@@ -1,0 +1,36 @@
+# Python virtual environments
+.venv/
+env/
+venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# IDE/Editor specific files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Data files (adjust as needed)
+*.csv
+*.json
+*.pkl
+*.h5
+
+# Model checkpoints and saved models
+models/
+checkpoints/
+*.pth
+*.pt
+
+# Log files
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Configuration files with sensitive information
+config.ini
+.env
